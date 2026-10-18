@@ -1,5 +1,3 @@
-# Use Case Diagram: Concert Quick View
-
 ![User_Diagram__2_](uploads/3528c83ec359dff930d46ccbda53233c/User_Diagram__2_.png)
 > **At a glance:** 3 actors · 5 use cases · 1 include · 1 extend · 1 generalization
 
