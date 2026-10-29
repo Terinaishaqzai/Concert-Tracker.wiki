@@ -1,4 +1,6 @@
-## Shared features across storyboards:
+## Shared features
 * Easy comparing
 * 
 * 
+
+## Cohesive Storyboard
