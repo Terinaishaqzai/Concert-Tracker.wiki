@@ -1,3 +1,10 @@
+## Cohesive Storyboard
+.
+.
+.
+.
+.
+
 ## Features of each storyboard (before)
 * Tickets & Concerts show insufficient metrics upfront
 * Pop-ups, banners, and ads
@@ -16,5 +23,3 @@
 * Quick ticket purchase
 * Concert show price as a range, based on available tickets
 * Each ticket also shows number remaining
-
-## Cohesive Storyboard
