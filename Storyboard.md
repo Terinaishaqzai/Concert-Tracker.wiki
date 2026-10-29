@@ -1,4 +1,4 @@
-## Cohesive Storyboard
+## Consolidated Storyboard – Quick View of Concert Tickets
 <img width="750" height="600" alt="StoryboardBefore" src="https://github.com/user-attachments/assets/d79d6b5b-8500-4a95-b0cb-d76ebe058be4" /><br>
 <img width="750" height="450" alt="StoryboardAfter" src="https://github.com/user-attachments/assets/9b44bec3-9919-4b9a-8643-29a8ca1c19f7" />
 
