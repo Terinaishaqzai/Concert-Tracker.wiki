@@ -2,7 +2,7 @@
 <img width="750" height="600" alt="StoryboardBefore" src="https://github.com/user-attachments/assets/d79d6b5b-8500-4a95-b0cb-d76ebe058be4" /><br>
 <img width="750" height="450" alt="StoryboardAfter" src="https://github.com/user-attachments/assets/9b44bec3-9919-4b9a-8643-29a8ca1c19f7" />
 
-## Features of each storyboard (before)
+## Features of the Original Storyboard (Before)
 * Tickets & Concerts show insufficient metrics upfront
 * Pop-ups, banners, and ads
 * Various sub-menus
@@ -12,7 +12,7 @@
 * Layout inconsistencies between events
 * Buy a ticket without forewarning that it's sold out 
 
-## Features of each storyboard (after)
+## Planned Features of the Original Storyboard (After)
 * Tickets & Concerts show many metrics upfront (date, price, location)
 * Tickets & Concerts shown in a consistent list format
 * Quick ticket comparison
@@ -20,3 +20,31 @@
 * Quick ticket purchase
 * Concert show price as a range, based on available tickets
 * Each ticket also shows number remaining
+
+---
+
+## Updated Storyboard — Sprint 1 MVP
+<img width="720" height="405" alt="Sprint 1 MVP Storyboard" src="https://github.com/user-attachments/assets/a7593956-9467-477f-8fe9-9c18fbbb9610" />
+
+
+This is our updated storyboard based on the website we built in Sprint 1.
+
+**Before:** Users visit different ticket websites to compare concert prices and information. This takes a lot of time.
+
+**After:** Users open Concert Tracker, see concert cards, and click Quick View to compare concerts in a table.
+
+### Features Implemented in Sprint 1
+
+- Show concert names, dates, locations, and prices.
+- Show seat ratings.
+- Switch between concert cards and a Quick View table.
+- View concerts without logging in.
+
+### Features Not Yet Implemented
+
+- Sold-out status and remaining ticket counts.
+- Ticket purchases on our website.
+- ZIP Code filtering.
+- Real-time concert data.
+
+Our current MVP uses sample concert data.
