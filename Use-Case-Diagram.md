@@ -55,3 +55,33 @@ This diagram shows who interacts with our app and the goals they can accomplish.
 | **Include** | UC1 → UC3 | Viewing tickets always requires fetching listings. |
 | **Extend** | UC2 → UC1 | Filtering optionally adds to the basic view. |
 | **Generalization** | Registered User → Guest User | A Registered User inherits every use case available to a Guest User, plus their own (UC4, UC5). |
+
+
+
+## Revised Use Case Diagram Sprint 1
+
+<img width="1640" height="2310" alt="use_case_sprint1" src="https://github.com/user-attachments/assets/fe0ccd14-b21d-482f-bb05-2176ce8b9804" />
+
+
+> **At a glance:** 4 actors · 12 use cases · 3 include · 2 extend · 1 generalization
+
+After refining our storyboard and starting the MVP, we updated the use case diagram to match the features we are actually building. Dashed ovals mark new or changed use cases; solid ovals are unchanged from the original diagram.
+
+### Changes
+
+- **System renamed to "Concert Tracker"** to match the name used in our storyboard and app.
+- **Search and Filter Concerts (new)** – Guests and registered users search for concerts by artist, date, or location from the main search bar. It «includes» Fetch Ticket Listings because every search pulls results from the ticket API. Related issue: [#2](https://github.com/Terinaishaqzai/Concert-Tracker/issues/2)
+- **View Tickets at a Glance (unchanged)** – Shows each listing's name, location/distance, price, date, and seat/row. It still «includes» Fetch Ticket Listings. Related issue: [#3](https://github.com/Terinaishaqzai/Concert-Tracker/issues/3)
+- **Sort Results (new)** – Optionally «extends» View Tickets at a Glance so users can reorder results (e.g., by price or date). Related issue: [#3](https://github.com/Terinaishaqzai/Concert-Tracker/issues/3)
+- **Compare Vendor Prices (new)** – Lets users compare the same ticket across vendors. It «includes» Fetch Ticket Listings. Related issue: [#1](https://github.com/Terinaishaqzai/Concert-Tracker/issues/1)
+- **Go to Vendor to Buy (changed)** – Now available to guest users too, since the Buy button simply redirects to the vendor's site and doesn't require an account. Related issue: [#3](https://github.com/Terinaishaqzai/Concert-Tracker/issues/3)
+- **Ask Concert Assistant (new)** – Added the chatbot panel from our storyboard, where users ask questions using example prompts. We added an **AI Assistant (External API)** actor because the chatbot relies on an outside AI service. Related issue: planned for Sprint 2 (issue to be created)
+- **Log In (changed)** – Moved to the Guest User actor, because a guest is the one who logs in to become a registered user. Viewing the profile was split into its own use case. Related issue: planned for Sprint 2 (issue to be created)
+- **View Profile (new)** – Registered users can view their account info. Related issue: planned for Sprint 2 (issue to be created)
+- **Manage Favorites (changed)** – Replaces "Save Favorite Concert" and now covers adding and removing favorites. Related issue: [#4](https://github.com/Terinaishaqzai/Concert-Tracker/issues/4)
+- **Get Price Alerts (new)** – Optionally «extends» Manage Favorites so registered users are notified of price changes on saved concerts. Related issue: [#4](https://github.com/Terinaishaqzai/Concert-Tracker/issues/4)
+- **View Past Chats/Events (new)** – Matches the storyboard sidebar (e.g., Drake tickets, Harry Styles, Jazz concerts), letting registered users revisit previous chats and events. Related issue: planned for Sprint 2 (issue to be created)
+
+### Sprint Scope Note
+
+Use cases that need saved user data or outside services (Log In, View Profile, Manage Favorites, Get Price Alerts, View Past Chats/Events, Ask Concert Assistant) are planned for Sprint 2, when we add business logic and database persistence. For Sprint 1, the chatbot panel appears in the GUI to match our storyboard, but it is not yet connected to the AI Assistant API. Sprint 1 focuses on the GUI and its interactions.
