@@ -60,7 +60,7 @@ This diagram shows who interacts with our app and the goals they can accomplish.
 
 ## Revised Use Case Diagram Sprint 1
 
-<img width="1640" height="2310" alt="use_case_sprint1" src="https://github.com/user-attachments/assets/fe0ccd14-b21d-482f-bb05-2176ce8b9804" />
+<img width="600" alt="use_case_sprint1" src="https://github.com/user-attachments/assets/fe0ccd14-b21d-482f-bb05-2176ce8b9804" />
 
 
 > **At a glance:** 4 actors · 12 use cases · 3 include · 2 extend · 1 generalization
