@@ -118,9 +118,17 @@ The sample program compiled and generated both card and list HTML. However, this
 
 Greyson is responsible for ZIP Code filtering.
 
-His final implementation was not available when this draft was prepared. He plans to upload his code and update his Wiki section.
+Zip Code Filtering allows users to enter 5-digit ZIP to find matching & nearby concerts.
+UI Layer: ZIP search & handler in index. Display results & zip data to quick view
+App Layer: ConcertZipController &  ConcertZipService: Validate ZIP & find Nearby, search through ConcertSearchService
+Persistence: Add zip_code fields for data & display in sql repository & JSON
 
-This section needs his implementation details, four diagrams, test results, reuse information, and review status.
+Update constructors for new zip_code data field in Concert 
+
+Passed ConcertZipServiceTest
+
+Design diagrams: [docs/diagrams/greyson](https://github.com/Terinaishaqzai/Concert-Tracker/tree/main/docs/diagrams/greyson)
+
 
 ### Terina Ishaqzai – Concert Details
 
