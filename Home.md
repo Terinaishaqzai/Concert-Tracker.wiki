@@ -32,9 +32,19 @@ AI Functionality responds to questions about concert.
 
 Our team is developing storyboards for five user stories related to this feature. Each storyboard illustrates the user's experience before and after using Concert Tracker, including user actions, interface interactions, and system feedback.
 
-**Sprint #2 Feature:** Results Search with filters
+Quick View functionality includes Genre, Venue, City, Zip, Date, Price and Seat Rating at click of one button. Also added Buy button to link to ticket purchasing site.
 
-Team will add functionality to search concerts. This will include 
+**Sprint #2 Feature:** Search & Results Filters
+
+Added functionality for search by Artist, Genre, City and Zipcode filtering. 
+
+**Sprint #3 Feature:** Event History
+
+Changed hard coded "Past Events" to populate only after user clicks "buy" on any event. 
+
+**Sprint #4 Feature:** AskAI
+
+Added AskAI functionality. Users can now select from different questions to find an overview of the shown concerts.
 
 ## Project Documentation
 
