@@ -49,7 +49,7 @@ This is our updated storyboard based on the website we built in Sprint 1.
 
 Our current MVP uses sample concert data.
 
-##Storyboard #2 Search & Results Filters
+## Storyboard #2 Search & Results Filters
 <img width="960" height="720" alt="Storyboard 2" src="https://github.com/user-attachments/assets/c4239bd3-d34e-4b4c-b97d-d8516cd7801d" />
 
 ### Features Implemented in Sprint 2
@@ -60,7 +60,7 @@ Before: User must search all concert results to find concerts that match prefere
 After: User can search all events based on users preferred filters. User satisfied now that they can now easily find events that interest them
 
 
-##Storyboard #3 Event History
+## Storyboard #3 Event History
 <img width="960" height="720" alt="Storyboard 3" src="https://github.com/user-attachments/assets/4435fd72-7d5a-4e48-80f7-47a1eff24617" />
 
 ### Features Implemented in Sprint 3
@@ -70,7 +70,7 @@ Before: User must remember search filters and results to find concerts that inte
 
 After: Website stores recently viewed concerts in sidebar persistently. Users can reload site and revisit past concerts that interested them
 
-##Storyboard #4 AskAI
+## Storyboard #4 AskAI
 <img width="960" height="720" alt="Storyboard #4" src="https://github.com/user-attachments/assets/db324180-5d70-4e0d-88a4-21da1b84a926" />
 
 ### Features Implemented in Sprint 3
@@ -79,4 +79,4 @@ After: Website stores recently viewed concerts in sidebar persistently. Users ca
 
 Before: Users must compare each concert individually and remember important data
 
-Afer: Users can AskAI questions about current concert selection, giving users an easier way to compare concerts to find the right one.
+After: Users can AskAI questions about current concert selection, giving users an easier way to compare concerts to find the right one.
