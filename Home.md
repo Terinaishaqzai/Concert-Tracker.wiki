@@ -14,25 +14,27 @@ Users can search for concerts, quickly view important ticket information, compar
 ### Feature 1: Quick View of Concert Tickets
 Allows users to quickly see concert details, including artist, date, location, ticket prices, and availability, without navigating through multiple pages.
 
-### Feature 2: Search Concerts by Artist, Genre, or City
+### Feature 2: Search Concerts by Artist, Genre or City
 Allows users to find concerts based on their preferred artists, music genres, or locations.
 
-### Feature 3: Redirect user to 
+### Feature 3: Zipcode Search & Results Filtering
+Zipcode search filters based on first 3 digits, sort concert results based on price or time filters.
 
+### Feature 4: Concert Selection History
+Populate sidebar with events the user clicks.
 
-### Feature 4: Follow Artists and Get Concert Alerts
-Allows users to follow their favorite artists and receive notifications about upcoming concerts.
+### Feature 5: AskAI Concert Details
+AI Functionality responds to questions about concert.
 
-### Feature 5: Artist Recommendations and Preferences
-Provides concert and artist recommendations based on users' interests and preferences.
+## Sprint History
 
-## Current Sprint
-
-**Sprint 1:** October 28 – November 10, 2026
-
-**Current Feature:** Quick View of Concert Tickets
+**Sprint #1 Feature:** Quick View of Concert Tickets
 
 Our team is developing storyboards for five user stories related to this feature. Each storyboard illustrates the user's experience before and after using Concert Tracker, including user actions, interface interactions, and system feedback.
+
+**Sprint #2 Feature:** Results Search with filters
+
+Team will add functionality to search concerts. This will include 
 
 ## Project Documentation
 
