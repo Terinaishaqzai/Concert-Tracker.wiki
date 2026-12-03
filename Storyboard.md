@@ -52,11 +52,15 @@ Our current MVP uses sample concert data.
 ##Storyboard #2 Search & Results Filters
 <img width="960" height="720" alt="Storyboard 2" src="https://github.com/user-attachments/assets/c4239bd3-d34e-4b4c-b97d-d8516cd7801d" />
 
+### Features Implemented in Sprint 2
+- Added Search filters for Artist, Genre, Zipcode, and City
+
 
 ##Storyboard #3 Event History
 <img width="960" height="720" alt="Storyboard 3" src="https://github.com/user-attachments/assets/4435fd72-7d5a-4e48-80f7-47a1eff24617" />
-
+- Added recently viewed concert tab, allows users to view a concert and revisit later after webpage reload.
 
 ##Storyboard #4 AskAI
 <img width="960" height="720" alt="Storyboard #4" src="https://github.com/user-attachments/assets/db324180-5d70-4e0d-88a4-21da1b84a926" />
-
+- Added AskAI Functionality
+- User can ask PatriotAI to find concert based on preselected questions.
