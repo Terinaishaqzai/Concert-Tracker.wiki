@@ -50,6 +50,7 @@ This is our updated storyboard based on the website we built in Sprint 1.
 Our current MVP uses sample concert data.
 
 ##Storyboard #2 Search & Results Filters
+<img width="960" height="720" alt="Storyboard 2" src="https://github.com/user-attachments/assets/c4239bd3-d34e-4b4c-b97d-d8516cd7801d" />
 
 
 ##Storyboard #3 Event History
