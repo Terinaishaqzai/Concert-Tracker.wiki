@@ -53,9 +53,9 @@ Our current MVP uses sample concert data.
 <img width="960" height="720" alt="Storyboard 2" src="https://github.com/user-attachments/assets/c4239bd3-d34e-4b4c-b97d-d8516cd7801d" />
 
 
-##Storyboard #3 Event H
+##Storyboard #3 Event History
 <img width="960" height="720" alt="Storyboard 3" src="https://github.com/user-attachments/assets/4435fd72-7d5a-4e48-80f7-47a1eff24617" />
-istory
+
 
 ##Storyboard #4 AskAI
 
