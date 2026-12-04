@@ -51,7 +51,8 @@ Sample Data: During the implementation of Deliverable 5, I noticed that no upcom
 Ask AI Integration: Replaced the related-concerts placeholder with the recommendation service to provide consistent recommendations and exclude past concerts.
 ## Shuai 
 Links
-Original price sorting: https://github.com/Terinaishaqzai/Concert-Tracker/pull/15Final filter integration: https://github.com/Terinaishaqzai/Concert-Tracker/pull/24
+Original price sorting: https://github.com/Terinaishaqzai/Concert-Tracker/pull/15
+Final filter integration: https://github.com/Terinaishaqzai/Concert-Tracker/pull/24
 Final diagrams: docs/diagrams/shuai/integration/
 
 ## Greyson Buchanan
