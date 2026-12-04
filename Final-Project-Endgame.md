@@ -44,6 +44,12 @@ Reviewed PRs #22 and #26, including approving PR #26.
 Documented the feature on the wiki page
 
 Deliverable 05 – Recommend Artists (Eilaf).
+## Terina 
+Ask AI ("Patriot AI") lets a user open a concert, pick one of three questions (why like, best value, plan ahead), and read an answer from Patriot AI in a pop up.
+- Backend: ConcertAiService, ConcertAiController (POST /api/concerts/ai), and an AiClient interface with PatriotAiClient (real) and StubAiClient (demo).
+• Front end: the Ask AI pop up and right panel question buttons in index.html, the details panel that opens under the clicked concert, and the page scrolling fix.
+• Diagrams: docs/diagrams/terina/
+
 
 ## Shuai
 
