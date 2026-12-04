@@ -35,6 +35,13 @@ Documented the feature on the wiki page
 
 Deliverable 05 – Recommend Artists (Eilaf).
 
+## Shuai
+
+I added price sorting from low to high and high to low. For a price range like $80–500, the code uses the lowest price, which is $80. Missing or invalid prices stay at the end in both directions.
+For the final sprint, I fixed how search, ZIP filtering, and sorting work together. Changing the sort order now keeps the search text and ZIP. Clearing the ZIP keeps the search text and sort order.
+The concert cards and Quick View table show the same results. Invalid ZIP codes show an error message. Older requests cannot replace newer results.
+
+
 ## Change Log
 ## Eilaf Anwar
 Use Case Diagram: During Sprint 1, while revising the diagram, I changed “Save Favorite Concert” to “Manage Favorites” and added “Get Price Alerts” to better reflect the system’s functionality.
@@ -42,6 +49,11 @@ Use Case Diagram: During Sprint 1, while revising the diagram, I changed “Save
 Sample Data: During the implementation of Deliverable 5, I noticed that no upcoming concerts shared the same genre, which caused the recommendations section to return empty results. To address this, I added four sample concerts to schema.sql.
 
 Ask AI Integration: Replaced the related-concerts placeholder with the recommendation service to provide consistent recommendations and exclude past concerts.
+## Shuai 
+Links
+Original price sorting: https://github.com/Terinaishaqzai/Concert-Tracker/pull/15
+Final filter integration: https://github.com/Terinaishaqzai/Concert-Tracker/pull/24
+Final diagrams: docs/diagrams/shuai/integration/
 
 ## Greyson Buchanan
 Storyboards: Storyboards were updated after Sprint completion to match delivered product. 
@@ -59,6 +71,10 @@ The concert details panel and onCardClick() function implemented by Terina.
 Reusing these components helped avoid unnecessary code duplication, maintain consistency between features, and integrate the recommendation feature into the existing system without major changes to the project structure.
 
 ## Shuai 
+Design and reuse
+I reused the existing search, ZIP, and price sorting services. The code searches first, filters by ZIP, and then sorts the results. This keeps the code simple and avoids reading the database again.
+I kept the existing ZIP rule, which matches the first three digits. I also kept the existing rules for upcoming concerts and missing prices.
+
 
 
 ## Takeaways
