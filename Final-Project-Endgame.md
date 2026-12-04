@@ -100,6 +100,8 @@ Concert history reused certain components from the existing project. It used the
 
 Version Control had a learning curve, but became extremely useful as the project became more complex and more branches were made. Written and digital communication could not substitute verbal and live communication.
 
+Pair Programming provided high value help, especially with debugging.
+
 Terina Design Decisions:
 1. AI behind an interface. The service depends on AiClient, so tests and demos run with the stub and need no key or network.
 2. Fixed question ids. The browser sends why-like, best-value or plan-ahead, and the server builds the prompt (today's date, the opened concert, up to 3 related concerts, the question).
@@ -112,4 +114,7 @@ Problems found at design time
 
 
 ## UX Refinements
+•   Details open under the clicked concert and close on a second click.
+•   The right panel questions now open the Ask AI pop up.
+•   The page scrolls again, so lower concerts and the details panel can be reached.
 
