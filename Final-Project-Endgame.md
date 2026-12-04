@@ -1,5 +1,15 @@
 ## Technology Used
 
+Development: Java 17, JDK HttpServer, SQLite, and JDBC.
+
+Testing and Build Tools: JUnit 5 and Maven.
+
+Design and Documentation: PlantUML.
+
+Team Collaboration: GitHub issues, pull requests, code reviews, and wiki pages.
+
+The implementation followed the project’s layered architecture, using the repository pattern and dependency inversion to keep the components organized, reusable, and easier to maintain.
+
 
 ## Individual Contributions
 
