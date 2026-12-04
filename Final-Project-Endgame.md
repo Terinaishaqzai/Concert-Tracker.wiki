@@ -43,8 +43,20 @@ Sample Data: During the implementation of Deliverable 5, I noticed that no upcom
 
 Ask AI Integration: Replaced the related-concerts placeholder with the recommendation service to provide consistent recommendations and exclude past concerts.
 
+## Greyson Buchanan
 Storyboards: Storyboards were updated after Sprint completion to match delivered product. 
+
 ## Code Reuse
 
+## Eilaf 
+For Deliverable 5, I reused several components from the existing project:
+
+The shared Concert model, ConcertRepository, and SqliteConcertRepository from Deliverable 4.
+The findById() method and ConcertNotFoundException implemented by Terina.
+The “Price unavailable” label from my concert search feature in Deliverable 4.
+The concert details panel and onCardClick() function implemented by Terina.
+
+Reusing these components helped avoid unnecessary code duplication, maintain consistency between features, and integrate the recommendation feature into the existing system without major changes to the project structure.
 
 ## Takeaways
+
