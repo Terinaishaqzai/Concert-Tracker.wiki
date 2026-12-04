@@ -89,3 +89,4 @@ I kept the existing ZIP rule, which matches the first three digits. I also kept 
 
 ## Takeaways
 
+Version Control had a learning curve, but became extremely useful as the project became more complex and more branches were made. Written and digital communication could not substitute verbal and live communication.
