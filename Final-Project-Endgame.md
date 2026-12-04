@@ -51,6 +51,8 @@ I added price sorting from low to high and high to low. For a price range like $
 For the final sprint, I fixed how search, ZIP filtering, and sorting work together. Changing the sort order now keeps the search text and ZIP. Clearing the ZIP keeps the search text and sort order.
 The concert cards and Quick View table show the same results. Invalid ZIP codes show an error message. Older requests cannot replace newer results.
 
+## Nathan
+For Deliverable 5, I implemented the concert history feature, which allows users to automatically save a concert anytime they view it (open its details), making it easier to quickly return to concerts that once piqued their interest. This history is persistent between reloads, and is ordered top-to-bottom by the date the concert was viewed.
 
 ## Change Log
 ## Eilaf Anwar
@@ -85,7 +87,8 @@ Design and reuse
 I reused the existing search, ZIP, and price sorting services. The code searches first, filters by ZIP, and then sorts the results. This keeps the code simple and avoids reading the database again.
 I kept the existing ZIP rule, which matches the first three digits. I also kept the existing rules for upcoming concerts and missing prices.
 
-
+## Nathan
+Concert history reused certain components from the existing project. It used the `Concert`, `ConcertRepository`, and `SqliteConcertRepository` to get Concert information by its ID, and the `onCardClick()` from concert details was modified to also call the history `addEntry()` function.
 
 ## Takeaways
 
