@@ -1,4 +1,4 @@
-## Technology Used
+# Technology Used
 
 Development: Java 17, JDK HttpServer, SQLite, and JDBC.
 
@@ -11,7 +11,7 @@ Team Collaboration: GitHub issues, pull requests, code reviews, and wiki pages.
 The implementation followed the project’s layered architecture, using the repository pattern and dependency inversion to keep the components organized, reusable, and easier to maintain.
 
 
-## Individual Contributions
+# Individual Contributions
 
 ## Eilaf Anwar – Contributions (Deliverables 1–5)
 Deliverables 1–3: Requirements, Design, and MVP
@@ -54,7 +54,7 @@ The concert cards and Quick View table show the same results. Invalid ZIP codes 
 ## Nathan
 For Deliverable 5, I implemented the concert history feature, which allows users to automatically save a concert anytime they view it (open its details), making it easier to quickly return to concerts that once piqued their interest. This history is persistent between reloads, and is ordered top-to-bottom by the date the concert was viewed.
 
-## Change Log
+# Change Log
 ## Eilaf Anwar
 Use Case Diagram: During Sprint 1, while revising the diagram, I changed “Save Favorite Concert” to “Manage Favorites” and added “Get Price Alerts” to better reflect the system’s functionality.
 
@@ -70,7 +70,7 @@ Final diagrams: docs/diagrams/shuai/integration/
 ## Greyson Buchanan
 Storyboards: Storyboards were updated after Sprint completion to match delivered product. 
 
-## Code Reuse
+# Code Reuse
 
 ## Eilaf 
 For Deliverable 5, I reused several components from the existing project:
@@ -90,6 +90,6 @@ I kept the existing ZIP rule, which matches the first three digits. I also kept 
 ## Nathan
 Concert history reused certain components from the existing project. It used the `Concert`, `ConcertRepository`, and `SqliteConcertRepository` to get Concert information by its ID, and the `onCardClick()` from concert details was modified to also call the history `addEntry()` function.
 
-## Takeaways
+# Takeaways
 
 Version Control had a learning curve, but became extremely useful as the project became more complex and more branches were made. Written and digital communication could not substitute verbal and live communication.
