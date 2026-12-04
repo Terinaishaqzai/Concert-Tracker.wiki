@@ -58,5 +58,8 @@ The concert details panel and onCardClick() function implemented by Terina.
 
 Reusing these components helped avoid unnecessary code duplication, maintain consistency between features, and integrate the recommendation feature into the existing system without major changes to the project structure.
 
+## Shuai 
+
+
 ## Takeaways
 
