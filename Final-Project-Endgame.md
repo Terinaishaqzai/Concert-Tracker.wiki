@@ -99,3 +99,17 @@ Concert history reused certain components from the existing project. It used the
 # Takeaways
 
 Version Control had a learning curve, but became extremely useful as the project became more complex and more branches were made. Written and digital communication could not substitute verbal and live communication.
+
+Terina Design Decisions:
+1. AI behind an interface. The service depends on AiClient, so tests and demos run with the stub and need no key or network.
+2. Fixed question ids. The browser sends why-like, best-value or plan-ahead, and the server builds the prompt (today's date, the opened concert, up to 3 related concerts, the question).
+3. Reuses Eilaf's recommendations. The related concerts in the prompt come from ConcertRecommendationService.
+4. Settings in environment variables (URL, header name, key, model), so the key is never in the repository.
+
+Problems found at design time
+1. Calling Patriot AI directly would make every test need a key and a network, so we added the interface and stub.
+2. Ask AI and Recommendations both needed related concerts, so Ask AI calls the recommendation service instead of duplicating the lookup.
+
+
+## UX Refinements
+
