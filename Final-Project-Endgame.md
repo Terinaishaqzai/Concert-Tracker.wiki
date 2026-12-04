@@ -1,1 +1,50 @@
-## Test
+## Technology Used
+
+
+## Individual Contributions
+
+## Eilaf Anwar – Contributions (Deliverables 1–5)
+Deliverables 1–3: Requirements, Design, and MVP
+Wrote issue #4, Follow Artists and Get Concert Alerts, including the user story, target user, value, priority, and time estimate.
+Completed User Story #3.3.
+Created the Use Case Diagram and completed all subsequent updates, including changing “Save Favorite Concert” to “Manage Favorites” and adding “Get Price Alerts.”
+Completed the MVP Project Management section.
+
+Deliverable 4: Concert Search (Issue #2)
+Developed ConcertSearchService and ConcertSearchController with the endpoint GET /api/concerts/search?q= to allow users to search for concerts by artist, genre, venue, or city. The search is case-insensitive, displays only upcoming concerts, and sorts results by the closest date. Concerts without pricing information display “Price unavailable.”
+
+Implemented the initial Java backend structure, including the Concert model, ConcertRepository interface, SqliteConcertRepository, App.java, schema.sql, and pom.xml. These components were later reused by other team members for their features.
+
+(Eliaf)Wrote JUnit tests to verify the search functionality.
+Created four UML diagrams, available in docs/diagrams/eilaf/.
+Submitted PR #16, which was reviewed and approved by Shuai.
+Reviewed and merged PRs #15, #17, and #20, and resolved a merge conflict in App.java.
+
+(Eliaf) Deliverable 5: Recommend Artists
+Individual contribution: 100% of the assigned feature
+Developed ConcertRecommendationService to recommend up to three upcoming concerts in the same genre, sorted by the closest date. The service excludes past concerts and the concert currently being viewed. Concerts without pricing information display “Price unavailable.”
+Implemented ConcertRecommendationController with the endpoint GET /api/concerts/recommendations?id=N, returning a 400 error for invalid IDs and a 404 error when a concert is not found.
+Added the “You might also like” section to the existing concert details panel.
+
+(Eliaf) Integrated the recommendation service with the Ask AI feature so that both features use the same recommendation logic.
+Added four sample concerts to schema.sql to support recommendations across genres.
+Wrote seven JUnit tests and created four UML diagrams, available in docs/diagrams/eilaf/recommend/.
+Submitted PR #25, which was reviewed and approved by Terina.
+Reviewed PRs #22 and #26, including approving PR #26.
+Documented the feature on the wiki page
+
+Deliverable 05 – Recommend Artists (Eilaf).
+
+## Change Log
+## Eilaf Anwar
+Use Case Diagram: During Sprint 1, while revising the diagram, I changed “Save Favorite Concert” to “Manage Favorites” and added “Get Price Alerts” to better reflect the system’s functionality.
+
+Sample Data: During the implementation of Deliverable 5, I noticed that no upcoming concerts shared the same genre, which caused the recommendations section to return empty results. To address this, I added four sample concerts to schema.sql.
+
+Ask AI Integration: Replaced the related-concerts placeholder with the recommendation service to provide consistent recommendations and exclude past concerts.
+
+Storyboards: Storyboards were updated after Sprint completion to match delivered product. 
+## Code Reuse
+
+
+## Takeaways
