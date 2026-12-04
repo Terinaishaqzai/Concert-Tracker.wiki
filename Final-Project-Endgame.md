@@ -75,6 +75,8 @@ Final diagrams: docs/diagrams/shuai/integration/
 
 ## Greyson Buchanan
 Storyboards: Storyboards were updated after Sprint completion to match delivered product. 
+Debugging & Initialization help during final pair programming meeting.
+Reviewed and approved PR.
 
 # Code Reuse
 
