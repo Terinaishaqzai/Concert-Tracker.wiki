@@ -1,3 +1,24 @@
+## Agreement Minutes with the GTA (November 20)
+
+**Outcome:** The GTA approved our current MVP and agreed on the scope of the final sprint.
+
+**Agreed final feature:** Add one new feature from the three remaining features on our Wiki:
+1. Compare Prices
+2. Learn User Preferences
+3. Recommend Artists
+
+Or add an AI chatbot to our website.
+
+**What we chose:**
+- **Recommend Artists** (issue [#5 Artist Recommendations & Preferences](https://github.com/Terinaishaqzai/Concert-Tracker/issues/5)): when a user opens a concert, the site suggests up to 3 upcoming concerts in the same genre.
+- **Ask AI (Patriot AI):** instead of a full chatbot, an Ask AI pop-up on the concert details with three example questions, which sends the opened concert and its recommended concerts as context.
+
+**Changes needed to meet the sprint instructions:**
+- Every team member writes code for the final sprint, with 4 design diagrams and a teammate's approval on their pull request.
+- All feature data is stored in the SQLite database (no hard-coded data).
+- Search, ZIP filtering, and sorting work together without losing filters.
+
+
 # Technology Used
 
 Development: Java 17, JDK HttpServer, SQLite, and JDBC.
